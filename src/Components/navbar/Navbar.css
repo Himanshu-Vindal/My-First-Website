@@ -1,0 +1,116 @@
+
+
+body{
+  height: 100%;
+  
+}
+
+nav {
+  height: 80px;
+  width: 100%;
+  background-color:transparent;
+  display: flex;
+
+  justify-content:space-between;
+  align-items: center;
+  padding: 0 40px;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+
+}
+
+.logo {
+  font-size: 35px;
+  font-weight: bold;
+  color: #fff;
+}
+
+#nav-list {
+  display: flex;
+  gap: 50px;
+
+}
+#nav-list li {
+  list-style: none;
+  color: rgba(255, 255, 255, 0.2);
+  cursor: pointer;
+}
+
+#nav-list li a {
+  text-decoration: none;
+  color: #fff;
+  transition: 0.3s ease-in-out;
+  font-size: larger;
+}
+
+#hamburger{
+    visibility: hidden;
+    cursor: pointer;
+    
+
+
+}
+
+
+.bar{
+  height: 3px;
+  width: 34px;
+  background-color: white;
+  display: block;
+  transition: 0.3s ease;
+  margin: 5px auto;
+  -webkit-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+
+
+
+
+  
+}
+
+
+.active{
+  color:red;
+}
+
+.dark-nav{
+  background-color: rgba(8, 0, 58);
+  
+}
+
+/* media query for small devices */
+
+@media (max-width: 768px) {
+
+    nav{
+        
+        width: 100%;
+        position: relative;
+        background-color: rgba(8, 0, 58, 0.9) ;
+
+    }
+
+
+
+    #hamburger{
+        visibility: visible;
+        
+        
+        
+    
+    
+    }
+
+    
+
+    #nav-list{
+      display: none;
+    }
+
+
+
+
+
+
+}

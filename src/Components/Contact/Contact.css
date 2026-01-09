@@ -1,0 +1,252 @@
+.contact {
+  width: 100%;
+  height: 220vh;
+  background-color: rgb(21, 21, 21);
+  padding-top: 100px;
+  /* border: 5px solid blueviolet; */
+ 
+
+}
+
+.contact-text {
+  
+  width: 100%;
+  height: 35%;
+  
+
+  padding-left: 160px;
+  /* border: 5px solid rgb(226, 43, 98); */
+
+}
+
+.contact-text p {
+  font-size: 26px;
+  color: rgb(252, 85, 8);
+  font-weight: 570;
+  margin-left: -60px;
+  margin-top: 30px;
+  letter-spacing: 3px;
+  font-style: normal;
+
+}
+
+.contact-text h1 {
+  font-size: 46px;
+  margin-top: 20px;
+  margin-left: 40px;
+  word-spacing: 10px;
+  letter-spacing: -0.3px;
+  line-height: 63px;
+  font-weight: 700;
+  font-family: Montserrat, sans-serif;
+  color: white;
+}
+
+.contact-text h2 {
+  font-size: 46px;
+  color: rgb(3, 93, 92);
+  font-weight: 600;
+  letter-spacing: 0.3;
+  margin-left: 46px;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+  width: 400px;
+}
+
+.contact-text h2:hover {
+  color: rgb(252, 85, 8);;
+}
+
+
+.foot{
+    width: 100%;
+    height:300px ;
+  
+    margin-top: 50px;
+    margin-left: auto;
+    display: flex;
+    justify-content: space-around;  
+    padding-left: 120px; 
+    /* border: 5px solid rgb(5, 165, 0); */
+    
+}
+
+.foot div{
+  /* border: 5px solid rgb(165, 88, 0); */
+    
+    width: 35%;
+}
+
+.foot div h3{
+
+    color: rgba(255, 255, 255, 0.25);
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing:  2px;
+    line-height: 19.6875px;
+    margin-bottom: 50px;
+}
+
+.foot div p{
+     font-size: 28px;
+     font-weight: 400;
+     line-height:47.992px ;
+     color: white;
+}
+
+
+.follow{
+    padding-left: 70px;
+}
+
+
+.form{
+    width: 100%;
+    height:200px;
+    display: flex;
+    justify-content: space-around;
+    /* border: 5px solid rgb(226, 131, 43); */
+    
+    align-items: center;
+    color: white;
+}
+
+.btn2{
+    outline: none;
+    padding: 20px 50px;
+    color: white;
+    font-size: large;
+    transition: ease-in-out 0.3s ;
+    box-shadow: inset 0 0 0 0 rgb(242, 101, 34);
+    cursor: pointer;
+    background-color:transparent ;
+    border:2px solid rgb(242, 101, 34) ;
+    outline: none;
+    height: 70px;
+    margin-top: 15px;
+    letter-spacing: 1px;
+    /* overflow: hidden; */
+    
+}
+
+.btn2:hover {
+    box-shadow: inset 300px 0 0 0  rgb(242, 101, 34);
+
+  
+  
+}
+
+.form h2{
+    color: rgba(255, 255, 255, 0.25);
+    font-size: 15px;
+    position: relative;
+    top: -40px;
+    letter-spacing: 2px;
+    font-weight: 600 ;
+    
+    
+    
+}
+
+.form input[type="email"]{
+    width: 500px;
+    height: 66px;
+    border: none;
+    background-color: rgba(0, 0, 0, 0.2);
+    color:  rgba(255, 255, 255);
+    /* outline-color: rgba(255, 255, 255, 0.5); */
+    padding: 30px;
+    font-size: large;
+    outline: none;
+   transition: all 0.3s ease-in-out;
+  padding-top: 40px;
+  margin-right: -10px;
+  
+   
+
+}
+
+.form input[type="submit"]{
+
+  height: 66px;
+font-size: 12px;
+letter-spacing:3px ;
+font-weight: 600;
+  background-color :rgb(242, 101, 34);
+  border-left-width: 1.11111px;
+  cursor: pointer;
+  font-weight: 600;
+  
+  width:  143.203px;
+  outline: 0;
+  border: 0;
+  color: white;
+  position: relative;
+  top: -8px;
+  left: -105px;
+
+
+}
+
+#submitting{
+  margin-top: 5px;
+  margin-left: 15px;
+  font-size: 14px;
+}
+
+.copyright{
+
+  position: relative;
+  top: 90px;
+  left: 0px;
+  border-top: 1px solid  rgba(255, 255, 255, 0.075); 
+  width: 100%;
+  height: 100px;
+  padding-left: 160px;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  /* border: 5px solid rgb(255, 0, 0);
+   */
+
+  
+}
+
+.copyright h4{
+  color: rgba(255, 255, 255, 0.226);
+  font-size: 16px;
+  font-weight: 400;
+
+}
+
+.copyright span:hover{
+color: rgb(0, 133, 133);
+transition: all 0.4s linear;
+cursor: pointer;
+}
+
+.copyright button{
+  margin-right: 20px;
+  margin-top: -20px;
+  width: 60px;
+  height: 60px;
+  line-height: 60px;
+  font-size: 17px;
+  background-color: rgba(0, 0, 0, 0.6) ;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease-in-out;
+  border: 0;
+  outline: 0;
+  color: white;
+
+}
+.copyright button:hover{
+ background-color:  rgb(242, 101, 34);
+}
+
+.copyright button img{
+  width: 12px;
+}

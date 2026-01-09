@@ -1,0 +1,283 @@
+.banner {
+  width: 100%;
+  height: auto;
+  background-color: linear-gradient(rgba(8, 0, 58, 0.7), rgba(8, 0, 58, 0.7));
+
+  background-image:  url("../../assets/banner.jpg");
+    
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  /* border: 5px solid crimson;   */
+
+  display: flex;
+  justify-content: space-between;
+  
+}
+
+.bnr {
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  position: relative;
+
+  width: 70%;
+  height: 100vh;
+
+  word-spacing: 10px;
+  /* border: 5px solid red; */
+ 
+}
+
+.bnr h1 {
+  font-size: 5vw;
+  font-weight: 600;
+  left: 62px;
+  position: absolute;
+  top: 150px;
+  /* letter-spacing: -1px; */
+}
+
+.btn {
+  background-color: transparent;
+  border: 2px solid rgb(242, 101, 34);
+  outline: none;
+
+  color: white;
+  font-size: large;
+  transition: ease-in-out 0.3s;
+  box-shadow: inset 0 0 0 0 rgb(242, 101, 34);
+  cursor: pointer;
+  width: 27%;
+  height: 12%;
+
+  position: absolute;
+  bottom: 27px;
+  display: flex;
+  left: 69px;
+  bottom: 88px;
+  justify-content: center;
+  align-items: center;
+  
+}
+.fa-solid {
+  font-size: 25px;
+  margin-left: 20px;
+}
+.fa-solid:hover {
+  transform: traslateX(35px);
+}
+.btn:hover {
+  box-shadow: inset 300px 0 0 0 rgb(242, 101, 34);
+}
+
+/* social-media-icon starts */
+
+.social-media {
+  display: flex;
+  flex-direction: column;
+
+  padding: 20px;
+
+  align-self: self-start;
+  /* border: 5px solid rgb(73, 7, 150); */
+  gap: 5px;
+}
+
+.social-media i {
+  font-size: 25px;
+  color: #fff;
+  transform: translateX(90px);
+  padding: 10px;
+  cursor: pointer;
+  /* border: 5px solid red; */
+}
+
+#fb{
+  cursor: pointer;
+  padding: 15px 10px;
+}
+
+.social-media span {
+  background-color: rgba(0, 0, 0, 0.349);
+  color: rgb(242, 101, 34);
+  opacity: 0;
+
+  position: relative;
+  left: -30px;
+}
+
+.fa-facebook-f:hover + .facebook {
+  opacity: 1;
+  transition: 0.5s ease-in;
+}
+
+.fa-twitter:hover + .twitter {
+  opacity: 1;
+  transition: 0.5s ease-in;
+}
+
+.fa-instagram:hover + .instagram {
+  opacity: 1;
+  transition: 0.5s ease-in;
+}
+
+.fa-linkedin-in:hover + .linkedin {
+  opacity: 1;
+  transition: 0.5s ease-in;
+}
+
+.fa-whatsapp:hover + .whatsapp {
+  opacity: 1;
+  transition: 0.5s ease-in;
+}
+
+.social-media a {
+  text-decoration: none;
+  cursor: pointer;
+}
+
+
+/* Media query for small devices */
+@media(max-width:600px) {  
+  .banner{
+
+    /* border: 5px solid red; */
+
+  }
+
+.bnr {
+  
+  /* border: 6px solid rgb(42, 165, 58); */
+  width: 100%;
+  
+  
+  
+  
+  
+}
+
+.bnr h1{
+
+  font-size: 7vw;
+  top: 25%;
+  /* left: -62px; */
+
+}
+
+.btn{
+  bottom: 80px;
+  width: 269.781px;
+  left: 130px;
+  
+}
+.social-media{
+  display: none;
+}
+}
+
+@media(max-width:450px){
+
+
+  .bnr {
+  
+    /* border: 6px solid rgb(42, 165, 58); */
+    width: 100%;
+    text-align:center;
+    
+    
+    
+    
+  }
+
+  .btn{
+    bottom: 80px;
+    width: 269.781px;
+    left: 100px;
+    
+  }
+}
+
+@media(max-width:390px){
+
+
+  .bnr {
+  
+    /* border: 6px solid rgb(42, 165, 58); */
+    width: 100%;
+    text-align:center;
+    
+    
+    
+    
+  }
+
+  .btn{
+    bottom: 80px;
+    width: 269.781px;
+    left: 70px;
+    
+  }
+}
+@media(max-width:320px){
+
+
+  .bnr {
+  
+    /* border: 6px solid rgb(42, 165, 58); */
+    width: 100%;
+    text-align:center;
+    
+    
+    
+    
+  }
+
+  .btn{
+    bottom: 80px;
+    width: 229.781px;
+    left: 40px;
+    
+  }
+  
+.bnr h1{
+
+  font-size: 7vw;
+  top: 25%;
+  left: 40px;
+
+}
+}
+@media(max-width:270px){
+
+
+  .bnr {
+  
+    /* border: 6px solid rgb(42, 165, 58); */
+    width: 100%;
+    text-align:center;
+    
+    
+    
+    
+  }
+
+  .btn{
+    bottom: 80px;
+    width: 200.781px;
+    left: 50px;
+    
+    
+  }
+  
+.bnr h1{
+
+  font-size: 7vw;
+  top: 25%;
+  left: 20px;
+
+}
+}
+
